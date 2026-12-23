@@ -1,0 +1,72 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* Page */
+  --paper: #ffffff;
+  --raised: #ffffff;
+  --ink: #0b0b0b;
+  --soft: #2c2e2d; /* reading text */
+  --muted: #5b5f5d; /* small text: 4.5:1 or more on --paper and --pale */
+  --pale: #f1f3f2;
+  --line: #d3d8d5;
+  --dark: #0b0b0b;
+  --on-dark: #ffffff;
+  --on-dark-muted: #b3b8b5;
+
+  /* The two test bars of the chart. They never change with the owner's colour. */
+  --red: #e0202b;
+  --green: #00834f;
+  --bars: linear-gradient(90deg, var(--red) 50%, var(--green) 50%);
+  --danger: #b3261e;
+
+  --accent: #00834f;
+  --on-accent: #ffffff;
+  --accent-ink: #00774a;
+  --accent-light: #58c796;
+
+  /* Type */
+  --font-display: 'Chivo Variable', 'Arial Black', Arial, sans-serif;
+  --font-text: 'Chivo Variable', Arial, sans-serif;
+  --font-label: 'Chivo Mono Variable', ui-monospace, Menlo, monospace;
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.25rem, 4.4vw, 5rem);
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--paper);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: var(--line);
+  --bk-line-strong: #8a8a86; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: color-mix(in srgb, var(--accent) 8%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--dark);
+  --bk-head-ink: var(--on-dark);
+  --bk-head-line: transparent;
+  --bk-summary-bg: var(--pale);
+  --bk-summary-ink: var(--bk-ink);
+  --bk-summary-muted: var(--bk-muted);
+  --bk-summary-line: var(--bk-line);
+  --bk-veil: rgb(11 11 11 / 0.72);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: var(--radius);
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 900;
+  --bk-title-tracking: -0.015em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 450;
+  --bk-label-size: 0.8125rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout: the brand pane's width */
+}

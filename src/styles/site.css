@@ -382,3 +382,45 @@ em.em { font-style: normal; font-weight: 300; }
 }
 @media (max-width: 379px) { .wordmark { font-size: 1.25rem; } .btn--header { padding-inline: 0.9rem; } }
 @media (max-width: 345px) { .wordmark { font-size: 1.0625rem; } .btn--header { padding-inline: 0.7rem; } .site-header { gap: 0.75rem; } }
+
+/* A long business name wraps between its words inside the header on phones; a name that fits on one line looks the same as before. */
+@media (max-width: 767.98px) {
+  .site-header {
+    height: auto;
+    min-height: 4.75rem;
+  }
+
+  .site-header .wordmark {
+    flex: 0 1000 auto;
+    min-width: min-content;
+    margin-block: -0.5rem;
+    white-space: normal;
+    text-wrap: balance;
+  }
+
+  .visit__sign {
+    width: max-content;
+    max-width: 84cqw;
+    white-space: normal;
+    text-align: center;
+    text-wrap: balance;
+  }
+}
+
+@media (min-width: 700.02px) and (max-width: 767.98px) {
+  .visit__sign {
+    max-width: 60cqw;
+  }
+}
+
+/* The header floats over the hero: when the name makes it taller, the page moves down by the same amount and the strip above the hero takes its color. */
+@media (max-width: 767.98px) {
+  .site-header {
+    position: sticky;
+    margin-bottom: -4.75rem;
+  }
+
+  #root:has(.hero) {
+    background: linear-gradient(var(--paper) 8rem, transparent 0);
+  }
+}

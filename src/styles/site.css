@@ -424,3 +424,24 @@ em.em { font-style: normal; font-weight: 300; }
     background: linear-gradient(var(--paper) 8rem, transparent 0);
   }
 }
+
+/* Long business names: src/lib/nameFit.ts marks them on <html>, and each takes the room this header really has. Short names stay as drawn. */
+[data-name] .site-header .wordmark { line-height: 1.1; }
+[data-name='long'] .site-header .wordmark { font-size: clamp(0.9375rem, 4.25vw, 1.0625rem); }
+@media (max-width: 345.98px) {
+  [data-name='long'] .site-header { flex-wrap: wrap; height: auto; row-gap: 0; padding-block: 0.5rem; }
+  [data-name='long'] .site-header .wordmark { flex: 1 1 100%; }
+  [data-name='long'] .site-header::before { opacity: 1; }
+}
+@media (min-width: 768px) {
+  [data-name] .site-header .wordmark { flex-shrink: 1000; min-width: min-content; white-space: normal; text-wrap: balance; }
+  [data-name='long'] .site-header .wordmark { font-size: 1.15625rem; }
+  [data-name] .site-nav a { white-space: nowrap; }
+}
+/* The sign above the shop door carries a long name on two or three smaller lines. */
+[data-name] .visit__sign { width: max-content; max-width: 34cqw; white-space: normal; text-align: center; text-wrap: balance; letter-spacing: 0.08em; }
+[data-name='long'] .visit__sign { font-size: 2.6cqw; }
+@media (max-width: 767.98px) {
+  [data-name] .visit__sign { max-width: 72cqw; }
+  [data-name='long'] .visit__sign { font-size: 5cqw; }
+}

@@ -18,7 +18,7 @@ export const siteContent = defineSiteContent({
       label: 'Brand',
       description: 'Your name or logo and your colour.',
       fields: [
-        { type: 'text', id: 'brand.wordmark', label: 'Name', help: 'Shown in the header and on the shopfront in the last photograph.', default: 'Lark & Lens', maxLength: 28, required: true },
+        { type: 'text', id: 'brand.wordmark', label: 'Name', help: 'Shown in the header and on the shopfront in the last photograph.', default: 'Lark & Lens', maxLength: 40, required: true },
         { type: 'image', id: 'brand.logo', label: 'Logo', help: 'Optional. Replaces the name in the header.', default: null, aspectRatio: 4 },
         { type: 'color', id: 'brand.accent', label: 'Brand colour', help: 'Buttons and small highlights. Text on it is chosen for you. The red and green bars of the chart keep their own colours.', default: '#00834f' },
       ],
